@@ -45,4 +45,4 @@ Disallow: /forgot-password
 Disallow: /verify-otp
 Disallow: /reset-password
 
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://studentai-frontend.pages.dev/sitemap.xml

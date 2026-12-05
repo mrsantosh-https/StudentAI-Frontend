@@ -4,6 +4,7 @@ import Topbar from "../components/Topbar";
 import { useUser } from "../context/UserContext";
 import DashboardCard from "../components/DashboardCard";
 import SEO from "../components/SEO";
+import "../styles/dashboard.css";
 import api from "../services/api";
 
 import {
