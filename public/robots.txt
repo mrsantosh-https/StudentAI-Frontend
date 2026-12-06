@@ -20,7 +20,6 @@ Disallow: /mock-interview-history
 Disallow: /mock-interview-result/
 
 Disallow: /career-roadmap
-Disallow: /ai-career-coach
 
 Disallow: /job-tracker
 Disallow: /job-matcher
