@@ -4,7 +4,7 @@ import axios from "axios";
 // API BASE URL
 export const API_URL =
   import.meta.env.VITE_API_URL ||
-  "https://studentai-backend.ethiodeploy.app/api";
+  "https://studentai-backend.ethiodeploy.xyz/api";
 
 // AXIOS INSTANCE
 const api = axios.create({
